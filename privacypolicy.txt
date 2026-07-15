@@ -1,0 +1,123 @@
+# Privacy Policy for NICE CXone Token Helper
+
+**Effective date:** 15 July 2026
+
+## 1. Overview
+
+NICE CXone Token Helper is a Chrome extension intended for authorised engineers, developers, and support personnel who need to retrieve an authentication token from their own active NICE CXone browser session for API testing, integration development, and troubleshooting.
+
+This Privacy Policy explains what information the extension accesses, how that information is used, and how it is protected.
+
+## 2. Information accessed by the extension
+
+The extension may access the following information:
+
+* Authentication tokens associated with the user’s active NICE CXone browser session.
+* Network request information from supported NICE CXone domains where required to identify the relevant authentication token.
+* The URL and limited page information for the currently active NICE CXone browser tab.
+* Extension settings and the most recently retrieved token stored within the user’s browser.
+
+The extension does not intentionally collect names, postal addresses, payment information, health information, browsing history from unrelated websites, or other personal information that is not required for its stated purpose.
+
+## 3. How information is used
+
+Information accessed by the extension is used only to provide its single purpose: enabling an authorised user to retrieve and copy an authentication token from their active NICE CXone session for authorised engineering, API testing, integration, and troubleshooting activities.
+
+The extension does not use accessed information for:
+
+* Advertising or marketing.
+* User profiling.
+* Behavioural analysis.
+* Credit or lending decisions.
+* Selling data.
+* Purposes unrelated to the extension’s stated functionality.
+
+## 4. Token handling
+
+Authentication tokens are sensitive credentials and should be handled securely.
+
+The extension may temporarily display and locally store the most recently retrieved token so that the user can view or copy it. The token remains within the user’s Chrome browser and is not intentionally transmitted by the extension to the developer or to an external server.
+
+Users are responsible for protecting copied tokens and must only use them in accordance with their organisation’s security policies and their authorised level of access.
+
+## 5. Local storage
+
+The extension uses Chrome’s extension storage functionality to save local extension settings and, where applicable, the most recently retrieved token.
+
+This information is stored within the user’s browser. The extension does not operate an external database or cloud service for storing retrieved tokens.
+
+Users can remove locally stored extension data by uninstalling the extension or clearing the extension’s stored data through Chrome.
+
+## 6. Network request access
+
+The extension uses Chrome’s web request functionality to observe relevant network requests made to supported NICE CXone domains.
+
+This access is used only to identify authentication information required for the extension’s user-facing token retrieval feature.
+
+The extension does not:
+
+* Monitor network requests from unrelated websites.
+* Block or redirect web requests.
+* Modify the contents of web requests.
+* Record a user’s general browsing history.
+* Transmit observed browsing activity to the developer or third parties.
+
+## 7. Website and tab access
+
+The extension only accesses supported NICE CXone pages and domains required for its functionality.
+
+Access to the active browser tab is initiated by a deliberate user action, such as clicking the extension. The extension does not use this permission to monitor unrelated browser tabs or websites.
+
+## 8. Data sharing and disclosure
+
+The extension does not sell, rent, trade, or share authentication tokens or user information with advertisers, data brokers, or other third parties.
+
+Information may only be disclosed where legally required, such as in response to a valid legal obligation. However, because the extension does not intentionally transmit retrieved tokens or user data to the developer, the developer would ordinarily have no such information to disclose.
+
+## 9. Remote code
+
+The extension does not download or execute remotely hosted code. All executable code required by the extension is included within the extension package distributed through the Chrome Web Store.
+
+## 10. Data retention
+
+Information stored by the extension remains locally within the user’s browser until it is:
+
+* Replaced by newer information.
+* Cleared through the extension’s functionality, where available.
+* Removed through Chrome’s extension storage controls.
+* Deleted when the extension is uninstalled.
+
+The developer does not maintain an external retention period because the extension does not intentionally transmit or centrally store retrieved tokens.
+
+## 11. Data security
+
+Reasonable measures are used to limit access to the supported NICE CXone domains and to keep extension processing within the user’s browser.
+
+No method of storing information on a device can be guaranteed to be completely secure. Users should treat retrieved authentication tokens as confidential credentials and should not share them with unauthorised individuals.
+
+## 12. User responsibilities
+
+Users must only use the extension:
+
+* With accounts and NICE CXone environments they are authorised to access.
+* For legitimate engineering, testing, integration, support, or troubleshooting purposes.
+* In accordance with their employer’s information-security policies.
+* In accordance with applicable laws, contracts, and platform terms.
+
+The extension must not be used to obtain or use another person’s authentication token without their knowledge and authorisation.
+
+## 13. Children’s privacy
+
+The extension is an engineering utility and is not designed or intended for use by children. It does not knowingly collect personal information from children.
+
+## 14. Changes to this Privacy Policy
+
+This Privacy Policy may be updated if the extension’s functionality or data-handling practices change.
+
+Any material changes will be reflected in an updated policy with a revised effective date. The extension’s Chrome Web Store privacy disclosures will also be updated where required.
+
+## 15. Contact
+
+Questions or concerns about this Privacy Policy can be sent to:
+
+**Email:** [YOUR CONTACT EMAIL]
